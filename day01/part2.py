@@ -1,4 +1,4 @@
-with open("ex1.txt", "r") as file:
+with open("day1.txt", "r") as file:
     numbers = file.read().splitlines()
 
 frequencies = {}
